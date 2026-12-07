@@ -1,2 +1,2 @@
 # SensorHub
-Plataforma de monitoramento de dispositivos IoT
+Monitoring plataform of IOT devices
