@@ -2,6 +2,8 @@
 
 # SensorHub
 
+![CI](https://github.com/wallisson12/SensorHub/actions/workflows/ci.yml/badge.svg)
+
 Plataforma de monitoramento IoT: sensores ESP32 enviam leituras para uma API Laravel, e um dashboard mostra o histórico, o status dos dispositivos e os alertas.
 
 > **Status:** em desenvolvimento (v0.1). O ambiente Docker está pronto; as funcionalidades abaixo estão sendo construídas em fases. Veja o [Roadmap](#roadmap).
