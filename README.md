@@ -19,7 +19,7 @@ A typical scenario: an ESP32 with a DHT22 sensor sits in a server room and posts
 MVP scope (checked items are done):
 
 - [x] Dockerized development environment (PHP-FPM, Nginx, MySQL, Redis, queue worker, scheduler, Mailpit)
-- [ ] User authentication
+- [x] User authentication
 - [ ] Device management with a per-device API token
 - [ ] Reading ingestion endpoint (`POST /api/v1/readings`)
 - [ ] Reading history with aggregation (raw, 5 min, 1 hour, 1 day)
