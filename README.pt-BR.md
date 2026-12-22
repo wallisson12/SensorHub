@@ -19,7 +19,7 @@ Um cenário típico: um ESP32 com sensor DHT22 fica em uma sala de servidores e 
 Escopo do MVP (itens marcados estão prontos):
 
 - [x] Ambiente de desenvolvimento com Docker (PHP-FPM, Nginx, MySQL, Redis, worker de fila, scheduler, Mailpit)
-- [ ] Autenticação de usuários
+- [X] Autenticação de usuários
 - [ ] Gestão de dispositivos com token de API por dispositivo
 - [ ] Endpoint de recebimento de leituras (`POST /api/v1/readings`)
 - [ ] Histórico de leituras com agregação (bruto, 5 min, 1 hora, 1 dia)
