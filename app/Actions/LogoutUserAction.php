@@ -13,6 +13,7 @@ class LogoutUserAction
      */
     public function handle(User $user): void
     {
-        $user->currentAccessToken()->delete();
+        $accessToken = $user->currentAccessToken();
+        $accessToken->delete();
     }
 }

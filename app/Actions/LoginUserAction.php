@@ -13,6 +13,8 @@ class LoginUserAction
 {
     /**
      * Handle the login request
+     *
+     * @param  array<string, mixed>  $data
      */
     public function handle(array $data): AuthResultDataDTO
     {
