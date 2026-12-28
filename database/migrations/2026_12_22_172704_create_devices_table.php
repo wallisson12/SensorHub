@@ -22,7 +22,7 @@ return new class extends Migration
             $table->string('token_hash', 64)->unique();
             $table->boolean('is_active')->default(true);
             $table->timestamp('last_seen_at')->nullable();
-            $table->enum('status', ['online', 'offline'])->default('offline');
+            $table->string('status')->default('offline');
             $table->timestamps();
         });
     }

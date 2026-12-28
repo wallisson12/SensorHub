@@ -23,7 +23,7 @@ class DeviceFactory extends Factory
     {
         return [
             'user_id' => User::factory(),
-            'name' => fake()->unique()->name(),
+            'name' => fake()->unique()->word(),
             'uuid' => fake()->uuid(),
             'token_hash' => fake()->unique()->sha256(),
             'is_active' => true,

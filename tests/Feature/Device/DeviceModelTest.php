@@ -57,7 +57,7 @@ class DeviceModelTest extends TestCase
      * @return void
      */
     #[Test]
-    public function deleting_user_can_delete_devices(): void
+    public function deleting_user_deletes_devices(): void
     {
         $user = User::factory()->create();
         $device = Device::factory()->for($user)->create();
