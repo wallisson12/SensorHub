@@ -19,7 +19,6 @@ class Device extends Model
     /** @use HasFactory<DeviceFactory> */
     use HasFactory;
 
-
     /*
      * The attributes that should be cast.
      *
